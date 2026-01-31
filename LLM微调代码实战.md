@@ -1,5 +1,5 @@
 # 实战笔记：基于 Qwen-7B LoRA 微调“Chat-甄嬛”
-> 📌 **GitHub 项目地址**：[Chat-甄嬛](https://github.com/your-username/Chat-Zhenhuang)  
+> 📌 **GitHub 项目地址**：[甄嬛robot](https://github.com/worlds3/zhenhuan-robot)  
 > 欢迎 Star ⭐ 和 Fork，一起探索 LLM 微调的实战之道！
 ## 🧠 核心思路与心得（写在前面）
 
@@ -15,7 +15,7 @@
 
 ## 1. 项目目标
 
-以 Github 开源项目为例子训练一个 **Chat-甄嬛**，利用《甄嬛传》剧本中所有关于甄嬛的台词和语句，基于 Qwen-7B 进行 **LoRA 微调**，打造一个模仿甄嬛语气的聊天机器人。
+以 datawhale的开源项目[Chat-甄嬛](https://github.com/datawhalechina/self-llm) 为例子训练一个 **Chat-甄嬛**，利用《甄嬛传》剧本中所有关于甄嬛的台词和语句，基于 Qwen-7B 进行 **LoRA 微调**，打造一个模仿甄嬛语气的聊天机器人。
 
 > **💡【为什么是 LoRA？】**
 > 在实际生产环境中，全量微调（Full Fine-tuning）一个 7B 以上的模型不仅需要昂贵的 A100 集群，还容易导致模型“灾难性遗忘”（即学了甄嬛的语气，忘了通用的知识）。

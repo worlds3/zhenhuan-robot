@@ -1,6 +1,6 @@
 # Chat-甄嬛：Qwen-7B LoRA 微调实战
 
-一个基于 Qwen-7B 模型的 LoRA 微调实战项目，使用《甄嬛传》剧本中甄嬛的台词打造一个具有甄嬛语气风格的聊天机器人。
+本文是对datawhale的开源项目[Chat-甄嬛](https://github.com/datawhalechina/self-llm)学习笔记，一个基于 Qwen-7B 模型的 LoRA 微调实战项目，使用《甄嬛传》剧本中甄嬛的台词打造一个具有甄嬛语气风格的聊天机器人。
 
 ## 📖 项目简介
 
