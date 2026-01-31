@@ -186,7 +186,7 @@ A: 检查以下几点：
 - 训练数据量是否足够
 
 ## 📚 参考资源
-
+- [datawhale的开源项目 Chat-甄嬛](https://github.com/datawhalechina/self-llm)
 - [Qwen 官方文档](https://github.com/QwenLM/Qwen)
 - [PEFT 库文档](https://github.com/huggingface/peft)
 - [LoRA 原论文](https://arxiv.org/abs/2106.09714)
